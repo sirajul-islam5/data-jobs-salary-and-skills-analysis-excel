@@ -1,4 +1,4 @@
-# Data Jobs Salary & Skills Analysis — Excel
+# Data Jobs Salary & Skills Analysis — Excel Project
 
 An Excel analytics project analyzing global data job market trends across salaries, in-demand skills, and the relationship between skill count and compensation. Built using Power Query (ETL), Power Pivot (data modeling & DAX), and Pivot Charts — covering 10 data job roles across multiple countries. The dataset covers real job postings sourced from LinkedIn, Indeed, ZipRecruiter, and other platforms, spanning 10 distinct data roles across countries worldwide. 
 
